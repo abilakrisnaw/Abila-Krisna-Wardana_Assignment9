@@ -1,0 +1,328 @@
+/* ===== Universal Selector ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Element Selector ===== */
+body {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f5f3fa;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #5B2C8E;
+}
+
+h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #6A5ACD;
+  margin-bottom: 10px;
+}
+
+h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #7B68EE;
+  margin-top: 15px;
+  margin-bottom: 8px;
+}
+
+p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+a {
+  color: #6A5ACD;
+}
+
+hr {
+  display: none;
+}
+
+/* ===== Positioning CSS - Nav Fixed ===== */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #5B2C8E;
+  padding: 12px 20px;
+  display: flex;
+  gap: 1.5rem;
+  z-index: 100;
+}
+
+/* ===== Descendant Selector ===== */
+nav a {
+  text-decoration: none;
+  color: #e0d4f5;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+/* ===== Body padding untuk nav fixed ===== */
+body {
+  padding-top: 50px;
+}
+
+/* ===== ID Selector - Header ===== */
+header {
+  background-color: #7B68EE;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+header h1 {
+  color: white;
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+}
+
+/* ===== Adjacent Sibling Selector ===== */
+header h1 + p {
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* ===== Class Selector ===== */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 25px 20px;
+}
+
+section {
+  background-color: #ffffff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  border-left: 4px solid #7B68EE;
+}
+
+/* ===== Child Selector ===== */
+section > h2 {
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e8e0f0;
+  margin-bottom: 12px;
+}
+
+/* ===== Table ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+thead {
+  background-color: #7B68EE;
+  color: white;
+}
+
+th, td {
+  padding: 8px 10px;
+  text-align: left;
+  border: 1px solid #d5cfe8;
+}
+
+/* ===== Attribute Selector ===== */
+tbody tr:nth-child(even) {
+  background-color: #f0ecf8;
+}
+
+tbody tr:hover {
+  background-color: #e0d4f5;
+}
+
+/* ===== List ===== */
+ul, ol {
+  margin-left: 25px;
+  margin-bottom: 10px;
+}
+
+li {
+  margin-bottom: 4px;
+}
+
+/* ===== Form ===== */
+form {
+  margin-top: 10px;
+}
+
+label {
+  font-weight: 500;
+  font-size: 0.95rem;
+  display: block;
+  margin-bottom: 4px;
+  color: #5B2C8E;
+}
+
+/* ===== Attribute Selector ===== */
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #c4b8e0;
+  border-radius: 4px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus {
+  outline: none;
+  border-color: #7B68EE;
+}
+
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #c4b8e0;
+  border-radius: 4px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+  resize: vertical;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #7B68EE;
+}
+
+input[type="submit"] {
+  background-color: #7B68EE;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 4px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #5B2C8E;
+}
+
+/* ===== Image responsive ===== */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #5B2C8E;
+  color: #e0d4f5;
+  text-align: center;
+  padding: 15px 20px;
+  font-size: 0.85rem;
+}
+
+footer p {
+  margin: 0;
+  color: #e0d4f5;
+}
+
+/* ===== RESPONSIVE - Tablet ===== */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+
+  main {
+    padding: 15px;
+  }
+
+  section {
+    padding: 15px;
+  }
+
+  table {
+    font-size: 0.8rem;
+  }
+
+  th, td {
+    padding: 6px 8px;
+  }
+
+  nav {
+    gap: 1rem;
+    padding: 10px 15px;
+  }
+
+  nav a {
+    font-size: 0.85rem;
+  }
+}
+
+/* ===== RESPONSIVE - Mobile ===== */
+@media (max-width: 576px) {
+  h1 {
+    font-size: 1.3rem;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  header {
+    padding: 25px 15px;
+  }
+
+  h2 {
+    font-size: 1.1rem;
+  }
+
+  nav {
+    gap: 0.8rem;
+    padding: 8px 10px;
+  }
+
+  nav a {
+    font-size: 0.8rem;
+  }
+
+  section {
+    padding: 12px;
+    margin-bottom: 15px;
+  }
+
+  table {
+    font-size: 0.75rem;
+  }
+
+  th, td {
+    padding: 5px 6px;
+  }
+
+  input[type="submit"] {
+    width: 100%;
+  }
+}
